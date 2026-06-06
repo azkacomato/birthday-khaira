@@ -1,173 +1,245 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Happy Birthday Khaira 🎉</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Angel 🎉</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-      font-family: Arial, sans-serif;
-    }
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
 
-    body {
-      margin: 0;
-      height: 100vh;
-      background: linear-gradient(135deg, #1e3c72, #2a5298);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      color: white;
-      overflow: hidden;
-    }
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    padding:20px;
+}
 
-    .card {
-      background: rgba(255,255,255,0.15);
-      padding: 25px;
-      border-radius: 20px;
-      width: 90%;
-      max-width: 420px;
-      animation: fadeIn 1s ease;
-    }
+.card{
+    width:100%;
+    max-width:550px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    animation:fadeIn 1s ease;
+}
 
-    h1 {
-      margin-bottom: 5px;
-    }
+h1{
+    color:#333;
+    margin-bottom:15px;
+}
 
-    p {
-      margin-top: 0;
-      font-size: 1.1em;
-    }
+p{
+    color:#555;
+    line-height:1.6;
+}
 
-    button {
-      margin: 10px;
-      padding: 12px 22px;
-      font-size: 1em;
-      border: none;
-      border-radius: 25px;
-      background: #ffd166;
-      cursor: pointer;
-      font-weight: bold;
-      transition: 0.2s;
-    }
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#ffb703;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:.3s;
+}
 
-    button:hover {
-      transform: scale(1.05);
-    }
+button:hover{
+    transform:scale(1.08);
+}
 
-    /* 🎂 KUE */
-    .cake {
-      margin: 20px auto;
-      width: 140px;
-      height: 80px;
-      background: #ffb703;
-      border-radius: 10px;
-      position: relative;
-      display: none;
-      animation: pop 0.6s ease;
-    }
+.hidden{
+    display:none;
+}
 
-    .cake::before {
-      content: "";
-      position: absolute;
-      top: -18px;
-      left: 10px;
-      width: 120px;
-      height: 18px;
-      background: #fb8500;
-      border-radius: 10px 10px 0 0;
-    }
+.cake{
+    width:180px;
+    height:100px;
+    margin:25px auto;
+    background:#ffb703;
+    border-radius:10px;
+    position:relative;
+    animation:pop .8s ease;
+}
 
-    /* 🕯️ LILIN */
-    .candle {
-      width: 8px;
-      height: 25px;
-      background: white;
-      position: absolute;
-      top: -40px;
-      left: 66px;
-    }
+.icing{
+    width:180px;
+    height:22px;
+    background:#fb8500;
+    border-radius:10px;
+    position:absolute;
+    top:-15px;
+}
 
-    .flame {
-      width: 10px;
-      height: 10px;
-      background: orange;
-      border-radius: 50%;
-      position: absolute;
-      top: -10px;
-      left: -1px;
-      animation: flicker 0.2s infinite alternate;
-    }
+.candle{
+    width:10px;
+    height:35px;
+    background:white;
+    position:absolute;
+    top:-45px;
+}
 
-    /* 🎈 BALON */
-    .balloon {
-      position: absolute;
-      bottom: -60px;
-      width: 30px;
-      height: 40px;
-      border-radius: 50%;
-      animation: fly 5s linear forwards;
-    }
+.c1{left:40px;}
+.c2{left:85px;}
+.c3{left:130px;}
 
-    @keyframes fly {
-      to {
-        transform: translateY(-120vh);
-        opacity: 0;
-      }
-    }
+.flame{
+    width:12px;
+    height:12px;
+    background:orange;
+    border-radius:50%;
+    position:absolute;
+    top:-10px;
+    left:-1px;
+    animation:flicker .2s infinite alternate;
+}
 
-    @keyframes flicker {
-      from { transform: scale(1); }
-      to { transform: scale(1.3); }
-    }
+.balloon{
+    position:absolute;
+    width:35px;
+    height:45px;
+    border-radius:50%;
+    bottom:-60px;
+    animation:fly 8s linear forwards;
+}
 
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(20px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
+footer{
+    margin-top:25px;
+    color:#777;
+    font-size:14px;
+}
 
-    @keyframes pop {
-      from { transform: scale(0); }
-      to { transform: scale(1); }
+@keyframes fly{
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
     }
-  </style>
+}
+
+@keyframes flicker{
+    from{transform:scale(1);}
+    to{transform:scale(1.3);}
+}
+
+@keyframes pop{
+    from{transform:scale(0);}
+    to{transform:scale(1);}
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
 </head>
 
 <body>
 
-  <div class="card">
-    <h1>🎉 Happy Birthday 🎉</h1>
-    <p>Untuk <strong>Khaira</strong></p>
+<div class="card">
 
-    <div class="cake" id="cake">
-      <div class="candle">
-        <div class="flame"></div>
-      </div>
+    <h1>🎉 Happy Birthday Angel 🎉</h1>
+
+    <p>
+        wooo selamat ulang tahun, Angel! 🎂<br><br>
+        semoga selalu sehat, bahagia,
+        sukses dalam semua yang sedang dijalani,
+        dan mendapatkan banyak hal baik di tahun ini.
+    </p>
+
+    <button onclick="showGift()">
+        🎁 Buka Hadiah
+    </button>
+
+    <div id="surprise" class="hidden">
+
+        <div class="cake">
+
+            <div class="icing"></div>
+
+            <div class="candle c1">
+                <div class="flame"></div>
+            </div>
+
+            <div class="candle c2">
+                <div class="flame"></div>
+            </div>
+
+            <div class="candle c3">
+                <div class="flame"></div>
+            </div>
+
+        </div>
+
+        <h2>🎂 Selamat Ulang Tahun! 🎂</h2>
+
+        <p>
+            semoga semua harapan baikmu tercapai
+            dan hari ini menjadi hari yang menyenangkan.
+        </p>
+
     </div>
 
-    <button onclick="showCake()">🎂 Tampilkan Kue</button>
-    <button onclick="balloons()">🎈 Lepaskan Balon</button>
-  </div>
+    <footer>
+        ✨ Created by <b>Azka Pro Player</b> ✨
+    </footer>
 
-  <script>
-    function showCake() {
-      document.getElementById("cake").style.display = "block";
+</div>
+
+<script>
+
+function showGift(){
+
+    document
+    .getElementById("surprise")
+    .classList
+    .remove("hidden");
+
+    createBalloons();
+}
+
+function createBalloons(){
+
+    for(let i=0;i<30;i++){
+
+        let balloon=document.createElement("div");
+
+        balloon.className="balloon";
+
+        balloon.style.left=Math.random()*100+"vw";
+
+        balloon.style.background=
+        `hsl(${Math.random()*360},80%,60%)`;
+
+        balloon.style.animationDuration=
+        (5+Math.random()*4)+"s";
+
+        document.body.appendChild(balloon);
+
+        setTimeout(()=>{
+            balloon.remove();
+        },9000);
     }
+}
 
-    function balloons() {
-      for (let i = 0; i < 12; i++) {
-        const b = document.createElement("div");
-        b.className = "balloon";
-        b.style.left = Math.random() * 100 + "vw";
-        b.style.background = `hsl(${Math.random() * 360}, 80%, 60%)`;
-        document.body.appendChild(b);
-
-        setTimeout(() => b.remove(), 5000);
-      }
-    }
-  </script>
+</script>
 
 </body>
 </html>
